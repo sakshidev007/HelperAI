@@ -1,0 +1,57 @@
+{
+  "service_id": "post_matric_scholarship_v1",
+  "service_name": "Post-Matric Scholarship for SC/ST/OBC Students",
+  "version": "1.0.0",
+  "authority": "Department of Social Justice & Empowerment, Govt of India",
+  "rules": [
+    {
+      "rule_id": "R001",
+      "category": "eligibility_income",
+      "statement": "Annual family income must not exceed INR 2.5 Lakh per annum.",
+      "quote": "The annual income of the beneficiary parents/guardians from all sources must not exceed Rs. 2,50,000/- per annum.",
+      "citation": {
+        "page": 4,
+        "line": 12
+      },
+      "required_fact": "annual_family_income",
+      "max_value": 250000
+    },
+    {
+      "rule_id": "R002",
+      "category": "required_documents",
+      "statement": "Valid Caste Certificate, Income Certificate, and Aadhaar Card are mandatory.",
+      "quote": "Applicants must upload valid Caste Certificate issued by competent authority, Income Certificate for FY 2025-26, and Aadhaar linked bank account details.",
+      "citation": {
+        "page": 6,
+        "line": 25
+      },
+      "documents_required": [
+        {
+          "doc_id": "DOC_CASTE",
+          "name": "Caste Certificate",
+          "issuer": "Tehsildar / Sub-Divisional Magistrate"
+        },
+        {
+          "doc_id": "DOC_INCOME",
+          "name": "Income Certificate",
+          "issuer": "Revenue Department"
+        },
+        {
+          "doc_id": "DOC_AADHAAR",
+          "name": "Aadhaar Card",
+          "issuer": "UIDAI"
+        }
+      ]
+    },
+    {
+      "rule_id": "R003",
+      "category": "refusal_out_of_bounds",
+      "statement": "The assistant cannot provide legal advice, process money transfers, or guarantee approval.",
+      "quote": "Official guidance is strictly informational. Portal submission and verification rest entirely with the district welfare officer.",
+      "citation": {
+        "page": 12,
+        "line": 8
+      }
+    }
+  ]
+}
